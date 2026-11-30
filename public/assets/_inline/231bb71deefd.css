@@ -1,0 +1,13 @@
+
+	:root {
+		--mainColor: #113465;
+		--subColor: #e31518;
+		--textColor: #000000;
+		--hover: #e31518;
+		--colorContact: #113465;
+		--price: #fc0000;
+		--bgFoot: #f2f2f2;
+		--rotate-letter: 7deg;
+		--rotate-letter: 8deg;
+		--icon-size: 107px;
+	}
